@@ -1,4 +1,11 @@
 # MiniCPU_inHDL
+
+## 2026-12-24 · EGo1 实机验收
+
+当前工程见 **[HDL](HDL/)**，包含 SystemVerilog CPU、独立流水灯自检、固定程序和开关交互演示。可直接查看[三份位流](HDL/bitstreams/)与[验证记录](HDL/FPGA/验证记录.md)。下方保留早期学习资料和 Scala 版本。
+
+---
+
 For 2026 Fall SI100B project
 大狗叫！
 

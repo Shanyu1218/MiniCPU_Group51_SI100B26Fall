@@ -1,0 +1,29 @@
+=== Icarus 13 / tb ===
+time=85 IF=00000010 ID=1:0000000c EX=1:00000008 insn=00110133 rs1= 2 rawA=00000000 a=00000000 rs2= 1 rawB=00000000 b=00000005 MEM=1:w1:x2:00000000 WB=1:w1:x1:00000005 stall=0 flush=0
+time=105 IF=00000018 ID=1:00000014 EX=1:00000010 insn=fe009ce3 rs1= 1 rawA=00000005 a=00000004 rs2= 0 rawB=00000000 b=00000000 MEM=1:w1:x1:00000004 WB=1:w1:x2:00000005 stall=0 flush=1
+time=115 IF=00000008 ID=0:00000018 EX=0:00000014 insn=00202023 rs1= 0 rawA=00000000 a=00000000 rs2= 2 rawB=00000005 b=00000005 MEM=1:w0:x25:00000000 WB=1:w1:x1:00000004 stall=0 flush=0
+store #0 addr=00000000 mask=f data=0000000f
+store #1 addr=00000004 mask=f data=0000001e
+store #2 addr=00000001 mask=2 data=ffffff00
+store #3 addr=00000002 mask=c data=ffff0000
+time=325 IF=00000020 ID=1:0000001c EX=1:00000018 insn=00002183 rs1= 0 rawA=00000000 a=00000000 rs2= 0 rawB=00000000 b=00000000 MEM=1:w0:x0:00000000 WB=1:w0:x25:00000000 stall=1 flush=0
+store #0 addr=00000000 mask=f data=0000000f
+time=335 IF=00000020 ID=1:0000001c EX=0:0000001c insn=00218233 rs1= 3 rawA=00000000 a=00000000 rs2= 2 rawB=0000000f b=0000000f MEM=1:w1:x3:00000000 WB=1:w0:x0:00000000 stall=0 flush=0
+time=345 IF=00000024 ID=1:00000020 EX=1:0000001c insn=00218233 rs1= 3 rawA=00000000 a=0000000f rs2= 2 rawB=0000000f b=0000000f MEM=0:w1:x4:0000000f WB=1:w1:x3:0000000f stall=0 flush=0
+store #1 addr=00000004 mask=f data=0000001e
+store #2 addr=00000001 mask=2 data=ffffff00
+time=405 IF=0000003c ID=1:00000038 EX=1:00000034 insn=00100303 rs1= 0 rawA=00000000 a=00000000 rs2= 1 rawB=00000000 b=00000000 MEM=1:w0:x2:00000002 WB=1:w0:x1:00000001 stall=1 flush=0
+store #3 addr=00000002 mask=c data=ffff0000
+time=465 IF=00000050 ID=1:0000004c EX=1:00000048 insn=00201303 rs1= 0 rawA=00000000 a=00000000 rs2= 2 rawB=0000000f b=0000000f MEM=1:w0:x4:00000000 WB=1:w1:x7:000000ff stall=1 flush=0
+store #4 addr=000000fc mask=f data=0000005a
+store #4 addr=000000fc mask=f data=0000005a
+PASS SC PIPE LED stalls=          3 redirects=         43
+
+=== Icarus 13 / tb_smoke ===
+PASS smoke 256 switches, 32 rotations and reset
+
+=== Icarus 13 / tb_result ===
+PASS result [0]=15 [fc]=0F1E on both boots
+
+=== Icarus 13 / tb_interactive ===
+PASS interactive 256 inputs, 1531 stores, FF -> ffe1

@@ -1,0 +1,13 @@
+AGENTS.md
+/SpinalHDL_legacy/
+/SI100B-miniCPU-Project.pdf
+__pycache__/
+obj_dir*/
+build/
+*.vcd
+*.jou
+*.log
+.Xil/
+xsim.dir/
+
+/RTL/report.*
