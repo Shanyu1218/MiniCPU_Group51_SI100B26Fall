@@ -1,5 +1,11 @@
 # MiniCPU_inHDL
 
+## 1228 Update
+
+我们完成了GCC part和RV32M的bonus部分，目前bouns除了Spinal HDL都已完成；并且都在Linux上跑通测试。
+
+现在的问题基本就是face check和report了。
+
 ## 1224 Update
 
 已成功拿到板子并完成测试，基本可以宣布项目的初步建构完成，之后的重心放到答辩、report和检验提交上，我们仍然要完全理解这个项目，或者至少看起来完全理解了这个项目。
