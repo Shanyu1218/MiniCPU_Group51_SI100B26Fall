@@ -1,0 +1,7 @@
+日期,板号,位流,SW_HEX,预期_HEX,左LD2实测,右LD1实测,复位后实测,照片,结论
+,,gccm.bit,D3,2741,,,,,
+,,gccm.bit,34,0C03,,,,,
+,,gccm.bit,FF,E110,,,,,
+,,gccm.bit,A0,00FA,,,,,
+,,gccm.bit,00,00F0,,,,,
+2026-12-30,EGo1,gccm.bit,C3,2440,24,40,,04-gccm-C3-2440.webp,通过（照片核对）

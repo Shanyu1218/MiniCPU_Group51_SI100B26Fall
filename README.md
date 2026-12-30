@@ -1,5 +1,15 @@
 # MiniCPU_inHDL
 
+## 2026-12-30 · GCCM 实板验证通过
+
+EGo1 上运行 GCC 编译的 RV32IM 程序。开关输入 `0xC3`，即 12 和 3，实测 LED 为 `0x2440`。高字节 `0x24` 表示积 36，低字节 `0x40` 表示商 4、余数 0。单周期和五级流水线仿真均得到相同结果，另通过 256 种输入、两次启动的仿真回归。
+
+[实板照片与指令分析](evidence/gccm-1230/GCCM.md) · [实测记录](evidence/gccm-1230/board.csv) · [仿真摘录](evidence/gccm-1230/gccm-sim.txt)
+
+[组员 A · Result](MiniCPU_Agent_A_1230.zip) 和 [组员 B · Interactive](MiniCPU_Agent_B_1230.zip) 均包含完整工程和本次实测证据。解压后从 `START.md` 开始。两组共学 GCCM，分别完成固定结果和开关交互实验。
+
+[12 月 28 日 RV32IM 工程](MiniCPU_RV32IM_1228.zip) 保留发布时的源码和位流。包内待上板说明记录的是当时状态，最新实测见上方链接。
+
 ## 1228 Update
 
 我们完成了GCC part和RV32M的bonus部分，目前bouns除了Spinal HDL都已完成；并且都在Linux上跑通测试。
